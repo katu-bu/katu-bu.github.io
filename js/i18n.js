@@ -1,0 +1,861 @@
+(function () {
+  window.EKATERINA_SITE = window.EKATERINA_SITE || {};
+
+  window.EKATERINA_SITE.i18n = {
+    en: {
+      meta: {
+        title: 'Ekaterina - Photographer in Andorra',
+        description: 'Natural light lifestyle, love story, maternity, family, and portrait photography in the Pyrenees of Andorra.'
+      },
+      nav: {
+        subtitle: 'Photographer in Andorra',
+        portfolio: 'Portfolio',
+        about: 'About',
+        packages: 'Packages',
+        faq: 'FAQ',
+        contact: 'Contact',
+        openMenu: 'Open navigation menu',
+        closeMenu: 'Close navigation menu',
+        langSwitcher: 'Language selector'
+      },
+      hero: {
+        title: 'TIMELESS STORIES',
+        subtitle: 'CAPTURED IN ANDORRA',
+        scroll: 'SCROLL',
+        imageAlt: 'Pyrenean mountain lake at dusk in Andorra with a couple by the water'
+      },
+      highlights: {
+        eyebrow: 'PRESERVING REAL EMOTIONS THROUGH THE YEARS',
+        cta: 'Explore portfolio'
+      },
+      categories: {
+        all: 'All',
+        'love-story': 'Love Story',
+        maternity: 'Maternity',
+        family: 'Family',
+        portrait: 'Portrait'
+      },
+      portfolio: {
+        heading: 'PORTFOLIO',
+        viewSeries: 'View series',
+        bookSession: 'Book this session',
+        closeSeries: 'Close series',
+        photosUnit: 'photos',
+        onRequestHeading: 'ON REQUEST',
+        onRequestSubtitle: 'Events, concerts, interiors & custom projects',
+        eventsTitle: 'Events & Concerts',
+        eventsCaption: 'Live music, concerts & private events',
+        interiorsTitle: 'Interiors & Spaces',
+        interiorsCaption: 'Interior photography for architects & designers',
+        sharedCta: 'View packages & conditions'
+      },
+      about: {
+        heading: 'ABOUT ME',
+        p1: "I'm Ekaterina, a natural-light photographer living in Andorra. Surrounded by mountains, lakes, and forests, I draw constant inspiration from the stillness and scale of the Pyrenees.",
+        p2: "I love catching genuine emotions, gentle touches, and living frames you'll want to revisit years from now. As a mom myself, I naturally connect with children so sessions feel relaxed, unhurried, and true to you.",
+        cta: 'Get in touch',
+        imageAlt: 'Ekaterina holding her camera outdoors in the sunlit Pyrenees mountains of Andorra'
+      },
+      packages: {
+        heading: 'PACKAGES',
+        subtitle: 'Photography sessions in Andorra',
+        popularBadge: '02 · POPULAR',
+        express: {
+          title: 'Essential',
+          price: '€150',
+          audience: 'Individual portrait',
+          features: [
+            '30 min session',
+            '1 look · 1 location',
+            '10–20 edited photos',
+            'Ready within 1-2 weeks'
+          ],
+          cta: 'Book session',
+          alt: 'Individual editorial portrait in natural mountain light'
+        },
+        standard: {
+          title: 'Signature',
+          price: '€250',
+          audience: 'Individual, couple or family',
+          features: [
+            '1 hour session',
+            '1–2 looks · 1 location',
+            '30–60 edited photos',
+            'Ready within 2-3 weeks'
+          ],
+          cta: 'Book session',
+          alt: 'Couple embracing in the sunlit Pyrenees mountains of Andorra'
+        },
+        reportage: {
+          title: 'Event & Reportage',
+          price: '€200 / h',
+          audience: 'Private events & concerts',
+          features: [
+            'Minimum 2 hours',
+            'Candid event coverage',
+            'Full edited gallery',
+            'Tailored delivery'
+          ],
+          cta: 'Inquire',
+          alt: 'Atmospheric live concert stage lighting and candid reportage'
+        },
+        includesHeading: 'EVERY PACKAGE INCLUDES',
+        includes: [
+          'Personalized location recommendations in Andorra',
+          'Outfit advice before your session'
+        ],
+        conditionsHeading: 'BOOKING & CONDITIONS',
+        conditions: [
+          'Pricing may vary depending on travel distance and location specifics',
+          'Weather rescheduling to a mutually convenient date at no extra cost'
+        ]
+      },
+      contact: {
+        heading: 'CONTACT',
+        intro: 'Write to me with your ideas and preferred dates in Andorra.',
+        emailLabel: 'EMAIL',
+        copyEmail: 'Copy',
+        emailCopied: 'Copied',
+        copyEmailAria: 'Copy email address',
+        instagramAria: 'Open Instagram profile',
+        form: {
+          nameLabel: 'Name',
+          namePlaceholder: 'Your name',
+          emailLabel: 'Email',
+          emailPlaceholder: 'you@example.com',
+          typeLabel: 'Session type',
+          types: {
+            'love-story': 'Love Story',
+            maternity: 'Maternity',
+            family: 'Family',
+            portrait: 'Portrait',
+            express: 'Essential Package (€150)',
+            standard: 'Signature Package (€250)',
+            reportage: 'Event & Reportage (€200/h)',
+            'on-request': 'On Request (Concert / Interior / Custom)'
+          },
+          messageLabel: 'Message & dates',
+          messagePlaceholder: 'Preferred dates, location ideas, or questions',
+          submit: 'Send message',
+          sending: 'Sending...',
+          errorMissing: 'Please enter your name, email, and a short message.',
+          errorEmail: 'Please enter a valid email address.',
+          successDraft: 'Your email client has opened with a pre-filled inquiry to katubudnikova@gmail.com.',
+          successSent: 'Thank you - your message has been sent. I will reply within 24 hours.',
+          errorSend: 'Could not send directly right now. Please write to katubudnikova@gmail.com.',
+          mailSubjectPrefix: 'Photography inquiry'
+        }
+      },
+      seo: {
+        ogLocale: 'en_US',
+        altSuffix: 'photography in Andorra',
+        schemaDescription: 'Ekaterina is a natural-light photographer in Andorra specializing in love story, maternity, family, portrait, and on-request event photography across the Pyrenees.'
+      },
+      faq: {
+        heading: 'FAQ',
+        items: [
+          {
+            q: 'Where in Andorra do photoshoots take place?',
+            a: 'Sessions take place outdoors across all of Andorra - including Andorra la Vella, Encamp, Vall d’Incles, Lake Engolasters, and more. Before each shoot, I recommend the best locations based on the season, light, and your wishes.'
+          },
+          {
+            q: 'What languages do you speak during a session?',
+            a: 'I speak Russian, English, and Spanish - so everyone feels comfortable and relaxed during the session.'
+          },
+          {
+            q: 'What happens if the mountain weather changes?',
+            a: 'Mountain weather in the Pyrenees is unpredictable. If rain, strong wind, or heavy fog makes shooting uncomfortable, we reschedule to a mutually convenient date at no extra cost.'
+          },
+          {
+            q: 'Do you help with outfits and preparation?',
+            a: 'Yes, every session includes personalized location recommendations in Andorra and styling guidance. General guidelines: choose clothing in natural fabrics and earthy tones, combine up to 3 colors per family while keeping a cohesive style, avoid large prints and logos, and opt for comfortable, relaxed pieces you can move freely in. If any doubts come up, I will always guide you and help you choose.',
+            intro: 'Yes, every session includes personalized location recommendations in Andorra and styling guidance. General guidelines:',
+            bullets: [
+              'choose clothing in natural fabrics and earthy tones,',
+              'combine up to 3 colors per family while keeping a cohesive style,',
+              'avoid large prints and logos,',
+              'opt for comfortable, relaxed pieces you can move freely in.'
+            ],
+            outro: 'If any doubts come up, I will always guide you and help you choose.'
+          },
+          {
+            q: 'How quickly will the photos be ready?',
+            a: 'Delivery timelines depend on the chosen session format. Expedited photo delivery is available for an additional fee upon request.'
+          },
+          {
+            q: 'Can I choose not to publish my photos on social media?',
+            a: "By booking a photoshoot, you agree to my creative vision, style, and editing, as well as the use of the resulting photographs in my portfolio and on social media. At the same time, I understand every family's situation - if it is important for you to keep photos of your children or maternity session private, we can always arrange this in advance."
+          }
+        ]
+      },
+      footer: {
+        copyright: '© 2026 Ekaterina · Andorra · Yak Software SLU',
+        legalNotice: 'Legal Notice',
+        privacyPolicy: 'Privacy Policy'
+      },
+      lightbox: {
+        close: 'Close gallery viewer',
+        prev: 'Previous photograph',
+        next: 'Next photograph'
+      },
+      legal: {
+        close: 'Close modal',
+        noticeTitle: 'Legal Notice',
+        noticeBody: [
+          'In accordance with the applicable legislation of the Principality of Andorra, this website is operated by Yak Software SLU.',
+          'Brand & Artistic Direction: Ekaterina - Photographer in Andorra.',
+          'Contact Email: katubudnikova@gmail.com.',
+          'All photographs, visual stories, and texts displayed on this website are protected by copyright and intellectual property laws. Any reproduction or redistribution without prior written authorization is prohibited.'
+        ],
+        privacyTitle: 'Privacy Policy',
+        privacyBody: [
+          'In compliance with Andorran Law 29/2021 on the Protection of Personal Data (LQPD), personal information submitted through the inquiry form or via email (name, email address, and message details) is processed solely by Yak Software SLU and Ekaterina to respond to your booking inquiry.',
+          'Your data is never sold or shared with third parties for marketing purposes and is kept only as long as necessary to manage your request or photography session.',
+          'You may request access, rectification, or deletion of your personal data at any time by writing to katubudnikova@gmail.com.'
+        ]
+      }
+    },
+
+    es: {
+      meta: {
+        title: 'Ekaterina - Fotógrafa en Andorra',
+        description: 'Fotografía con luz natural en los Pirineos de Andorra: love story, maternidad, familia, retratos y proyectos bajo petición.'
+      },
+      nav: {
+        subtitle: 'Fotógrafa en Andorra',
+        portfolio: 'Portfolio',
+        about: 'Sobre mí',
+        packages: 'Tarifas',
+        faq: 'FAQ',
+        contact: 'Contacto',
+        openMenu: 'Abrir menú de navegación',
+        closeMenu: 'Cerrar menú de navegación',
+        langSwitcher: 'Selector de idioma'
+      },
+      hero: {
+        title: 'HISTORIAS ATEMPORALES',
+        subtitle: 'CAPTURADAS EN ANDORRA',
+        scroll: 'EXPLORAR',
+        imageAlt: 'Lago de montaña en los Pirineos de Andorra al atardecer con una pareja'
+      },
+      highlights: {
+        eyebrow: 'GUARDANDO EMOCIONES REALES A TRAVÉS DE LOS AÑOS',
+        cta: 'Ver portfolio'
+      },
+      categories: {
+        all: 'Todo',
+        'love-story': 'Love Story',
+        maternity: 'Maternidad',
+        family: 'Familia',
+        portrait: 'Retrato'
+      },
+      portfolio: {
+        heading: 'PORTFOLIO',
+        viewSeries: 'Ver serie',
+        bookSession: 'Reservar esta sesión',
+        closeSeries: 'Cerrar serie',
+        photosUnit: 'fotos',
+        onRequestHeading: 'BAJO PETICIÓN',
+        onRequestSubtitle: 'Eventos, conciertos, interiores y proyectos a medida',
+        eventsTitle: 'Eventos y Conciertos',
+        eventsCaption: 'Música en vivo, conciertos y eventos privados',
+        interiorsTitle: 'Interiores y Espacios',
+        interiorsCaption: 'Fotografía de interiores para arquitectos y diseñadores',
+        sharedCta: 'Ver tarifas y condiciones'
+      },
+      about: {
+        heading: 'SOBRE MÍ',
+        p1: 'Soy Ekaterina, fotógrafa de luz natural y vivo en Andorra. Rodeada de montañas, lagos y bosques, encuentro inspiración constante en la calma y la grandeza de los Pirineos.',
+        p2: 'Me encanta capturar emociones sinceras, gestos delicados e imágenes vivas a las que querrás volver con el paso de los años. Como madre, conecto de forma natural con los niños para que cada sesión sea tranquila, sin prisas y fiel a vosotros.',
+        cta: 'Hablemos',
+        imageAlt: 'Ekaterina con su cámara al aire libre en las montañas de Andorra'
+      },
+      packages: {
+        heading: 'TARIFAS',
+        subtitle: 'Sesiones fotográficas en Andorra',
+        popularBadge: '02 · POPULAR',
+        express: {
+          title: 'Essential',
+          price: '€150',
+          audience: 'Retrato individual',
+          features: [
+            'Sesión de 30 min',
+            '1 estilismo · 1 localización',
+            '10–20 fotos editadas',
+            'Entrega en 1-2 semanas'
+          ],
+          cta: 'Reservar',
+          alt: 'Retrato editorial individual con luz natural en montaña'
+        },
+        standard: {
+          title: 'Signature',
+          price: '€250',
+          audience: 'Individual, pareja o familia',
+          features: [
+            'Sesión de 1 hora',
+            '1–2 estilismos · 1 localización',
+            '30–60 fotos editadas',
+            'Entrega en 2-3 semanas'
+          ],
+          cta: 'Reservar',
+          alt: 'Pareja abrazándose al atardecer en las montañas de Andorra'
+        },
+        reportage: {
+          title: 'Eventos y Reportaje',
+          price: '€200 / h',
+          audience: 'Eventos privados y conciertos',
+          features: [
+            'Mínimo 2 horas',
+            'Cobertura documental espontánea',
+            'Galería completa editada',
+            'Entrega adaptada al proyecto'
+          ],
+          cta: 'Consultar',
+          alt: 'Fotografía atmosférica de concierto y reportaje en vivo'
+        },
+        includesHeading: 'CADA SESIÓN INCLUYE',
+        includes: [
+          'Recomendación personalizada de localizaciones en Andorra',
+          'Asesoramiento de vestuario antes de la sesión'
+        ],
+        conditionsHeading: 'RESERVA Y CONDICIONES',
+        conditions: [
+          'El precio puede variar según la distancia de desplazamiento y las particularidades de la localización',
+          'Cambio de fecha por meteorología a otro día conveniente sin coste adicional'
+        ]
+      },
+      contact: {
+        heading: 'CONTACTO',
+        intro: 'Escríbeme contándome tu idea y las fechas que prefieres en Andorra.',
+        emailLabel: 'EMAIL',
+        copyEmail: 'Copiar',
+        emailCopied: 'Copiado',
+        copyEmailAria: 'Copiar correo electrónico',
+        instagramAria: 'Abrir perfil de Instagram',
+        form: {
+          nameLabel: 'Nombre',
+          namePlaceholder: 'Tu nombre',
+          emailLabel: 'Email',
+          emailPlaceholder: 'tu@ejemplo.com',
+          typeLabel: 'Tipo de sesión',
+          types: {
+            'love-story': 'Love Story',
+            maternity: 'Maternidad',
+            family: 'Familia',
+            portrait: 'Retrato',
+            express: 'Pack Essential (€150)',
+            standard: 'Pack Signature (€250)',
+            reportage: 'Eventos y Reportaje (€200/h)',
+            'on-request': 'Bajo petición (Concierto / Interior / A medida)'
+          },
+          messageLabel: 'Mensaje y fechas',
+          messagePlaceholder: 'Fechas preferidas, idea o localización',
+          submit: 'Enviar mensaje',
+          sending: 'Enviando...',
+          errorMissing: 'Por favor, indica tu nombre, email y un breve mensaje.',
+          errorEmail: 'Por favor, introduce un email válido.',
+          successDraft: 'Se ha abierto tu correo con el borrador listo para enviar a katubudnikova@gmail.com.',
+          successSent: 'Gracias, tu mensaje ha sido enviado. Te responderé en menos de 24 horas.',
+          errorSend: 'No se pudo enviar directamente ahora. Escríbeme a katubudnikova@gmail.com.',
+          mailSubjectPrefix: 'Consulta de sesión'
+        }
+      },
+      seo: {
+        ogLocale: 'es_ES',
+        altSuffix: 'fotografía en Andorra',
+        schemaDescription: 'Ekaterina es fotógrafa de luz natural en Andorra especializada en sesiones de pareja (love story), maternidad, familia, retrato y reportaje bajo petición en los Pirineos.'
+      },
+      faq: {
+        heading: 'FAQ',
+        items: [
+          {
+            q: '¿En qué lugares de Andorra realizas las sesiones?',
+            a: 'Fotografío al aire libre en toda Andorra: Andorra la Vella, Encamp, Vall d’Incles, el lago de Engolasters y otros rincones. Antes de la sesión selecciono las mejores localizaciones según la época del año, la luz y vuestros deseos.'
+          },
+          {
+            q: '¿En qué idiomas trabajas durante la sesión?',
+            a: 'Hablo ruso, inglés y español - para que todos os sintáis cómodos durante toda la sesión.'
+          },
+          {
+            q: '¿Qué ocurre si empeora el tiempo en la montaña?',
+            a: 'El clima en los Pirineos puede cambiar rápido. Si llueve o hay mal tiempo, cambiamos la sesión a otra fecha conveniente para todos sin ningún coste adicional.'
+          },
+          {
+            q: '¿Ayudas con la elección de ropa y preparación?',
+            a: 'Sí, cada sesión incluye selección personalizada de localizaciones en Andorra y asesoramiento de estilismo. Recomendaciones generales: elegir prendas de tejidos naturales y tonos propios de la naturaleza, combinar un máximo de 3 colores por familia manteniendo un estilo armonioso, evitar estampados grandes y logotipos, y optar por prendas cómodas y holgadas. Si surgen dudas, siempre os orientaré y ayudaré a elegir.',
+            intro: 'Sí, cada sesión incluye selección personalizada de localizaciones en Andorra y asesoramiento de estilismo. Recomendaciones generales:',
+            bullets: [
+              'elegir prendas de tejidos naturales y tonos propios de la naturaleza,',
+              'combinar un máximo de 3 colores por familia manteniendo un estilo armonioso,',
+              'evitar estampados grandes y logotipos,',
+              'optar por prendas cómodas y holgadas.'
+            ],
+            outro: 'Si surgen dudas, siempre os orientaré y ayudaré a elegir.'
+          },
+          {
+            q: '¿En cuánto tiempo estarán listas las fotos?',
+            a: 'Los plazos de entrega dependen del formato de sesión elegido. La entrega urgente de las fotografías es posible con un coste adicional bajo petición.'
+          },
+          {
+            q: '¿Es posible no publicar mis fotografías en redes sociales?',
+            a: 'Al reservar una sesión de fotos, aceptas automáticamente mi visión, estilo y edición, así como el uso del material realizado para su publicación en redes sociales y portfolio. Al mismo tiempo, comprendo la situación de cada familia - si para vosotros es importante no publicar fotos de vuestros hijos o de la sesión de embarazo, siempre podemos acordarlo de antemano.'
+          }
+        ]
+      },
+      footer: {
+        copyright: '© 2026 Ekaterina · Andorra · Yak Software SLU',
+        legalNotice: 'Aviso Legal',
+        privacyPolicy: 'Política de Privacidad'
+      },
+      lightbox: {
+        close: 'Cerrar galería',
+        prev: 'Fotografía anterior',
+        next: 'Fotografía siguiente'
+      },
+      legal: {
+        close: 'Cerrar ventana',
+        noticeTitle: 'Aviso Legal',
+        noticeBody: [
+          'De conformidad con la legislación vigente del Principado de Andorra, este sitio web es operado por Yak Software SLU.',
+          'Marca y dirección artística: Ekaterina - Fotógrafa en Andorra.',
+          'Correo de contacto: katubudnikova@gmail.com.',
+          'Todas las fotografías, series y textos mostrados en este sitio web están protegidos por derechos de autor y propiedad intelectual. Queda prohibida su reproducción sin autorización previa por escrito.'
+        ],
+        privacyTitle: 'Política de Privacidad',
+        privacyBody: [
+          'En cumplimiento de la Ley 29/2021, qualificada de protecció de dades personals (LQPD) de Andorra, los datos personales facilitados mediante el formulario o por correo electrónico son tratados exclusivamente por Yak Software SLU y Ekaterina para atender tu solicitud.',
+          'Tus datos no se ceden ni venden a terceros y se conservan únicamente durante el tiempo necesario para gestionar tu consulta o sesión.',
+          'Puedes ejercer tus derechos de acceso, rectificación o supresión escribiendo a katubudnikova@gmail.com.'
+        ]
+      }
+    },
+
+    ca: {
+      meta: {
+        title: 'Ekaterina - Fotògrafa a Andorra',
+        description: 'Fotografia amb llum natural als Pirineus d’Andorra: love story, maternitat, família, retrats i projectes sota petició.'
+      },
+      nav: {
+        subtitle: 'Fotògrafa a Andorra',
+        portfolio: 'Portafoli',
+        about: 'Sobre mi',
+        packages: 'Tarifes',
+        faq: 'FAQ',
+        contact: 'Contacte',
+        openMenu: 'Obrir menú de navegació',
+        closeMenu: 'Tancar menú de navegació',
+        langSwitcher: "Selector d'idioma"
+      },
+      hero: {
+        title: 'HISTÒRIES ATEMPORALS',
+        subtitle: 'CAPTURADES A ANDORRA',
+        scroll: 'EXPLORAR',
+        imageAlt: "Llac de muntanya als Pirineus d'Andorra al capvespre amb una parella"
+      },
+      highlights: {
+        eyebrow: 'PRESERVANT EMOCIONS REALS AL LLARG DELS ANYS',
+        cta: 'Veure portafoli'
+      },
+      categories: {
+        all: 'Tot',
+        'love-story': 'Love Story',
+        maternity: 'Maternitat',
+        family: 'Família',
+        portrait: 'Retrat'
+      },
+      portfolio: {
+        heading: 'PORTAFOLI',
+        viewSeries: 'Veure sèrie',
+        bookSession: 'Reservar aquesta sessió',
+        closeSeries: 'Tancar sèrie',
+        photosUnit: 'fotos',
+        onRequestHeading: 'SOTA PETICIÓ',
+        onRequestSubtitle: 'Esdeveniments, concerts, interiors i projectes a mida',
+        eventsTitle: 'Esdeveniments i Concerts',
+        eventsCaption: 'Música en directe, concerts i actes privats',
+        interiorsTitle: 'Interiors i Espais',
+        interiorsCaption: "Fotografia d'interiors per a arquitectes i dissenyadors",
+        sharedCta: 'Veure tarifes i condicions'
+      },
+      about: {
+        heading: 'SOBRE MI',
+        p1: "Sóc l'Ekaterina, fotògrafa de llum natural i visc a Andorra. Envoltada de muntanyes, llacs i boscos, trobo inspiració constant en la calma i la grandesa dels Pirineus.",
+        p2: "M'encanta capturar emocions genuïnes, gestos tendres i imatges vives a les quals voldràs tornar d'aquí a uns anys. Com a mare, connecto de manera natural amb els infants perquè cada sessió sigui tranquil·la, sense presses i autèntica.",
+        cta: 'Contactar',
+        imageAlt: 'Ekaterina amb la seva càmera a les muntanyes d’Andorra'
+      },
+      packages: {
+        heading: 'TARIFES',
+        subtitle: 'Sessions fotogràfiques a Andorra',
+        popularBadge: '02 · POPULAR',
+        express: {
+          title: 'Essential',
+          price: '€150',
+          audience: 'Retrat individual',
+          features: [
+            'Sessió de 30 min',
+            '1 vestuari · 1 localització',
+            '10–20 fotos editades',
+            'Lliurament en 1-2 setmanes'
+          ],
+          cta: 'Reservar',
+          alt: 'Retrat editorial individual amb llum natural de muntanya'
+        },
+        standard: {
+          title: 'Signature',
+          price: '€250',
+          audience: 'Individual, parella o família',
+          features: [
+            "Sessió d'1 hora",
+            '1–2 vestuaris · 1 localització',
+            '30–60 fotos editades',
+            'Lliurament en 2-3 setmanes'
+          ],
+          cta: 'Reservar',
+          alt: 'Parella abraçada a la posta de sol als Pirineus d’Andorra'
+        },
+        reportage: {
+          title: 'Esdeveniments i Reportatge',
+          price: '€200 / h',
+          audience: 'Actes privats i concerts',
+          features: [
+            'Mínim 2 hores',
+            'Cobertura documental espontània',
+            'Galeria completa editada',
+            'Lliurament adaptat al projecte'
+          ],
+          cta: 'Consultar',
+          alt: 'Fotografia atmosfèrica de concert i reportatge en directe'
+        },
+        includesHeading: 'CADA SESSIÓ INCLOU',
+        includes: [
+          'Recomanació personalitzada de localitzacions a Andorra',
+          'Assessorament de vestuari abans de la sessió'
+        ],
+        conditionsHeading: 'RESERVA I CONDICIONS',
+        conditions: [
+          'El preu pot variar segons la distància de desplaçament i les particularitats de la localització',
+          'Canvi de data per meteorologia a un altre dia convenient sense cost addicional'
+        ]
+      },
+      contact: {
+        heading: 'CONTACTE',
+        intro: 'Escriu-me amb la teva idea i les dates que prefereixes a Andorra.',
+        emailLabel: 'CORREU ELECTRÒNIC',
+        copyEmail: 'Copiar',
+        emailCopied: 'Copiat',
+        copyEmailAria: 'Copiar correu electrònic',
+        instagramAria: "Obrir perfil d'Instagram",
+        form: {
+          nameLabel: 'Nom',
+          namePlaceholder: 'El teu nom',
+          emailLabel: 'Correu electrònic',
+          emailPlaceholder: 'tu@exemple.com',
+          typeLabel: 'Tipus de sessió',
+          types: {
+            'love-story': 'Love Story',
+            maternity: 'Maternitat',
+            family: 'Família',
+            portrait: 'Retrat',
+            express: 'Pack Essential (€150)',
+            standard: 'Pack Signature (€250)',
+            reportage: 'Esdeveniments i Reportatge (€200/h)',
+            'on-request': 'Sota petició (Concert / Interior / A mida)'
+          },
+          messageLabel: 'Missatge i dates',
+          messagePlaceholder: 'Dates preferides, idea o localització',
+          submit: 'Enviar missatge',
+          sending: 'Enviant...',
+          errorMissing: 'Si us plau, indica el teu nom, correu electrònic i un missatge.',
+          errorEmail: 'Si us plau, introdueix un correu electrònic vàlid.',
+          successDraft: "S'ha obert el teu gestor de correu amb el missatge preparat per a katubudnikova@gmail.com.",
+          successSent: 'Gràcies, el teu missatge s’ha enviat. Et respondré en menys de 24 hores.',
+          errorSend: 'No s’ha pogut enviar ara mateix. Escriu-me a katubudnikova@gmail.com.',
+          mailSubjectPrefix: 'Sol·licitud de sessió'
+        }
+      },
+      seo: {
+        ogLocale: 'ca_AD',
+        altSuffix: 'fotografia a Andorra',
+        schemaDescription: "L'Ekaterina és fotògrafa de llum natural a Andorra especialitzada en sessions de parella (love story), maternitat, família, retrat i reportatge sota petició als Pirineus."
+      },
+      faq: {
+        heading: 'FAQ',
+        items: [
+          {
+            q: 'A quins indrets d’Andorra fas les sessions?',
+            a: 'Fotografio a l’aire lliure arreu d’Andorra: Andorra la Vella, Encamp, Vall d’Incles, el llac d’Engolasters i altres racons. Abans de la sessió trio les millors localitzacions segons l’estació, la llum i els vostres desitjos.'
+          },
+          {
+            q: 'En quins idiomes condueixes la sessió?',
+            a: 'Parlo rus, anglès i castellà - perquè tothom se senti còmode durant tota la sessió.'
+          },
+          {
+            q: 'Què passa si canvia el temps a la muntanya?',
+            a: 'El temps als Pirineus és canviant. Si plou o fa mal temps, reprogramem la sessió a un altre dia convenient per a tots sense cap cost addicional.'
+          },
+          {
+            q: 'Ajudes amb la tria del vestuari i la preparació?',
+            a: 'Sí, cada sessió inclou selecció personalitzada de localitzacions a Andorra i assessorament d’estilisme. Recomanacions generals: triar roba de teixits naturals i tons propis de la natura, combinar un màxim de 3 colors per família mantenint un estil harmoniós, evitar estampats grans i textos, i optar per peces còmodes i folgades. Si sorgeixen dubtes, sempre us orientaré i ajudaré a triar.',
+            intro: 'Sí, cada sessió inclou selecció personalitzada de localitzacions a Andorra i assessorament d’estilisme. Recomanacions generals:',
+            bullets: [
+              'triar roba de teixits naturals i tons propis de la natura,',
+              'combinar un màxim de 3 colors per família mantenint un estil harmoniós,',
+              'evitar estampats grans i textos,',
+              'optar per peces còmodes i folgades.'
+            ],
+            outro: 'Si sorgeixen dubtes, sempre us orientaré i ajudaré a triar.'
+          },
+          {
+            q: 'En quant de temps estaran llestes les fotografies?',
+            a: 'Els terminis de lliurament depenen del format de sessió escollit. L’escurçament del termini de lliurament és possible amb un cost addicional sota petició.'
+          },
+          {
+            q: 'És possible no publicar les meves fotografies a les xarxes socials?',
+            a: 'En acceptar una sessió de fotos, accepteu automàticament la meva visió, estil i edició, així com l’ús de tot el material realitzat per a la seva publicació a les xarxes socials i portafoli. Alhora, entenc la situació de cada família - si per a vosaltres és important no publicar fotografies dels infants o de la sessió d’embaràs, sempre ho podem acordar per endavant.'
+          }
+        ]
+      },
+      footer: {
+        copyright: '© 2026 Ekaterina · Andorra · Yak Software SLU',
+        legalNotice: 'Avís Legal',
+        privacyPolicy: 'Política de Privacitat'
+      },
+      lightbox: {
+        close: 'Tancar galeria',
+        prev: 'Fotografia anterior',
+        next: 'Fotografia següent'
+      },
+      legal: {
+        close: 'Tancar finestra',
+        noticeTitle: 'Avís Legal',
+        noticeBody: [
+          "D'acord amb la legislació vigent del Principat d'Andorra, aquest lloc web és operat per Yak Software SLU.",
+          'Marca i direcció artística: Ekaterina - Fotògrafa a Andorra.',
+          'Correu de contacte: katubudnikova@gmail.com.',
+          'Totes les fotografies, sèries i textos d’aquest lloc web estan protegits pels drets d’autor i propietat intel·lectual. En resta prohibida qualsevol reproducció sense autorització prèvia per escrit.'
+        ],
+        privacyTitle: 'Política de Privacitat',
+        privacyBody: [
+          "En compliment de la Llei 29/2021, qualificada de protecció de dades personals (LQPD) d'Andorra, les dades personals facilitades a través del formulari o per correu electrònic són tractades únicament per Yak Software SLU i Ekaterina per atendre la teva consulta.",
+          'Les teves dades no es cedeixen ni es venen a tercers i es conserven només durant el temps necessari per gestionar la sol·licitud o la sessió.',
+          "Pots exercir els teus drets d'accés, rectificació o supressió escrivint a katubudnikova@gmail.com."
+        ]
+      }
+    },
+
+    ru: {
+      meta: {
+        title: 'Ekaterina - Фотограф в Андорре',
+        description: 'Живые эмоциональные фотосессии на природе в Андорре: Love Story, беременность, семейные истории, портреты и съёмки по запросу.'
+      },
+      nav: {
+        subtitle: 'Фотограф в Андорре',
+        portfolio: 'Портфолио',
+        about: 'Обо мне',
+        packages: 'Услуги и цены',
+        faq: 'FAQ',
+        contact: 'Контакты',
+        openMenu: 'Открыть меню',
+        closeMenu: 'Закрыть меню',
+        langSwitcher: 'Выбор языка'
+      },
+      hero: {
+        title: 'ИСТОРИИ ВНЕ ВРЕМЕНИ',
+        subtitle: 'ЗАПЕЧАТЛЕННЫЕ В АНДОРРЕ',
+        scroll: 'ВНИЗ',
+        imageAlt: 'Горное озеро в Андорре на закате и силуэт пары у воды'
+      },
+      highlights: {
+        eyebrow: 'СОХРАНЯЯ ВАШИ ЭМОЦИИ СКВОЗЬ ГОДА',
+        cta: 'Смотреть портфолио'
+      },
+      categories: {
+        all: 'Все',
+        'love-story': 'Love Story',
+        maternity: 'Беременность',
+        family: 'Семейная',
+        portrait: 'Портрет'
+      },
+      portfolio: {
+        heading: 'ПОРТФОЛИО',
+        viewSeries: 'Смотреть серию',
+        bookSession: 'Записаться на эту съёмку',
+        closeSeries: 'Закрыть серию',
+        photosUnit: 'фото',
+        onRequestHeading: 'ПО ЗАПРОСУ',
+        onRequestSubtitle: 'Мероприятия, концерты, интерьеры и индивидуальные проекты',
+        eventsTitle: 'Концерты и события',
+        eventsCaption: 'Репортажная съёмка частных мероприятий и концертов',
+        interiorsTitle: 'Интерьеры и пространства',
+        interiorsCaption: 'Съёмка интерьеров для дизайнеров и архитекторов',
+        sharedCta: 'Смотреть пакеты и условия'
+      },
+      about: {
+        heading: 'ОБО МНЕ',
+        p1: 'Меня зовут Екатерина, я живу в Андорре и фотографирую на природе. В окружении гор, озёр и лесов я черпаю вдохновение в тишине и величии Пиренеев.',
+        p2: 'Мне нравится ловить искренние эмоции, нежные прикосновения и создавать живые кадры, к которым захочется возвращаться вновь и вновь спустя годы. Я сама мама, поэтому мне удается находить контакт с детьми. Съёмки проходят спокойно, без спешки и по-настоящему про вас и вашу историю.',
+        cta: 'Связаться',
+        imageAlt: 'Екатерина с камерой на фоне гор Андорры в закатном свете'
+      },
+      packages: {
+        heading: 'УСЛУГИ И ЦЕНЫ',
+        subtitle: 'Фотосессии в Андорре',
+        popularBadge: '02 · ПОПУЛЯРНЫЙ',
+        express: {
+          title: 'Essential',
+          price: '€150',
+          audience: 'Индивидуальный портрет',
+          features: [
+            '30 минут съёмки',
+            '1 образ · 1 локация',
+            '10–20 фото в обработке',
+            'Готовность 1-2 недели'
+          ],
+          cta: 'Записаться',
+          alt: 'Индивидуальный портрет на природе в горах Андорры'
+        },
+        standard: {
+          title: 'Signature',
+          price: '€250',
+          audience: 'Индивидуальная, парная или семейная',
+          features: [
+            '1 час съёмки',
+            '1–2 образа · 1 локация',
+            '30–60 фото в обработке',
+            'Готовность 2-3 недели'
+          ],
+          cta: 'Записаться',
+          alt: 'Пара на закате в горах Андорры'
+        },
+        reportage: {
+          title: 'Репортаж',
+          price: '€200 / ч',
+          audience: 'Частные мероприятия и концерты',
+          features: [
+            'Минимум 2 часа',
+            'Живые эмоции и ключевые моменты',
+            'Полная серия в обработке',
+            'Индивидуальные сроки отдачи'
+          ],
+          cta: 'Обсудить',
+          alt: 'Репортажная съёмка концерта и живых эмоций'
+        },
+        includesHeading: 'В КАЖДУЮ СЪЁМКУ ВКЛЮЧЕНО',
+        includes: [
+          'Индивидуальный подбор локаций в Андорре',
+          'Консультация по выбору образов до съёмки'
+        ],
+        conditionsHeading: 'УСЛОВИЯ СЪЁМКИ',
+        conditions: [
+          'Итоговая стоимость может меняться в зависимости от удалённости и особенностей локации',
+          'Перенос даты из-за погоды возможен на удобный всем день без доплаты'
+        ]
+      },
+      contact: {
+        heading: 'КОНТАКТЫ',
+        intro: 'Напишите мне о вашей идее и желаемых датах съёмки в Андорре.',
+        emailLabel: 'EMAIL',
+        copyEmail: 'Копировать',
+        emailCopied: 'Скопировано',
+        copyEmailAria: 'Скопировать email',
+        instagramAria: 'Открыть профиль Instagram',
+        form: {
+          nameLabel: 'Имя',
+          namePlaceholder: 'Ваше имя',
+          emailLabel: 'Email',
+          emailPlaceholder: 'you@example.com',
+          typeLabel: 'Формат съёмки',
+          types: {
+            'love-story': 'Love Story',
+            maternity: 'Беременность',
+            family: 'Семейная съёмка',
+            portrait: 'Портрет',
+            express: 'Пакет Essential (€150)',
+            standard: 'Пакет Signature (€250)',
+            reportage: 'Репортаж и события (€200/ч)',
+            'on-request': 'По запросу (концерт / интерьер / другое)'
+          },
+          messageLabel: 'Сообщение и даты',
+          messagePlaceholder: 'Желаемые даты, идеи локации или вопросы',
+          submit: 'Отправить заявку',
+          sending: 'Отправка...',
+          errorMissing: 'Пожалуйста, укажите имя, email и пару слов о съёмке.',
+          errorEmail: 'Пожалуйста, введите корректный email.',
+          successDraft: 'Открылся ваш почтовый клиент с готовым письмом на katubudnikova@gmail.com.',
+          successSent: 'Спасибо! Заявка отправлена, я отвечу вам в течение 24 часов.',
+          errorSend: 'Не удалось отправить форму напрямую - пожалуйста, напишите на katubudnikova@gmail.com.',
+          mailSubjectPrefix: 'Заявка на фотосессию'
+        }
+      },
+      seo: {
+        ogLocale: 'ru_RU',
+        altSuffix: 'фотосессия в Андорре',
+        schemaDescription: 'Екатерина - фотограф в Андорре, снимаю на природе в Пиренеях: Love Story, беременность, семейные истории, портреты и съёмки по запросу.'
+      },
+      faq: {
+        heading: 'FAQ',
+        items: [
+          {
+            q: 'Где именно в Андорре проходят съёмки?',
+            a: 'Снимаю на природе по всей Андорре: Андорра-ла-Велья, Энкамп, долина Инклес, озеро Энголастерс и т.д. Перед съёмкой подбираю лучшие локации под сезон и свет с учётом ваших пожеланий.'
+          },
+          {
+            q: 'На каких языках вы общаетесь на съёмке?',
+            a: 'Говорю на русском, английском и испанском языках - на съёмке комфортно всем участникам.'
+          },
+          {
+            q: 'Что делать, если в горах испортится погода?',
+            a: 'Погода в Пиренеях переменчива: если пойдёт дождь или будет неподходящая погода, мы перенесём съёмку на удобный всем день без какой-либо доплаты.'
+          },
+          {
+            q: 'Помогаете ли вы с выбором одежды и подготовкой?',
+            a: 'Да, в каждую съёмку входит индивидуальный подбор локаций в Андорре и консультация по образам. Общие рекомендации: выбирать одежду из натуральных тканей и природных оттенков, сочетать не более 3 цветов на семью, сохраняя единый стиль, избегать крупных принтов и надписей, отдавать предпочтение удобным и свободным вещам. Если появятся сомнения, я всегда подскажу и помогу с выбором.',
+            intro: 'Да, в каждую съёмку входит индивидуальный подбор локаций в Андорре и консультация по образам. Общие рекомендации:',
+            bullets: [
+              'выбирать одежду из натуральных тканей и природных оттенков,',
+              'сочетать не более 3 цветов на семью, сохраняя единый стиль,',
+              'избегать крупных принтов и надписей,',
+              'отдавать предпочтение удобным и свободным вещам.'
+            ],
+            outro: 'Если появятся сомнения, я всегда подскажу и помогу с выбором.'
+          },
+          {
+            q: 'Как быстро будут готовы фотографии?',
+            a: 'Сроки готовности фото зависят от выбранного формата съёмки. Сокращение срока готовности фото возможно за дополнительную плату по запросу.'
+          },
+          {
+            q: 'Можно ли отказаться от публикации фотографий в соцсетях?',
+            a: 'Соглашаясь на фотосессию, вы автоматически соглашаетесь с моим видением, стилем, обработкой, а также на использование всего отснятого материала для публикации в соцсетях и портфолио. При этом я с пониманием отношусь к каждой семье - если для вас важно не публиковать кадры с детьми или съёмку беременности, мы всегда можем договориться об этом заранее.'
+          }
+        ]
+      },
+      footer: {
+        copyright: '© 2026 Ekaterina · Andorra · Yak Software SLU',
+        legalNotice: 'Юридическая информация',
+        privacyPolicy: 'Политика конфиденциальности'
+      },
+      lightbox: {
+        close: 'Закрыть просмотр',
+        prev: 'Предыдущее фото',
+        next: 'Следующее фото'
+      },
+      legal: {
+        close: 'Закрыть окно',
+        noticeTitle: 'Юридическая информация',
+        noticeBody: [
+          'В соответствии с законодательством Княжества Андорра, оператор данного сайта - компания Yak Software SLU.',
+          'Творческий бренд: Ekaterina - Photographer in Andorra.',
+          'Контактный email: katubudnikova@gmail.com.',
+          'Все фотографии, серии и тексты на сайте защищены авторским правом. Копирование и распространение без письменного согласия автора запрещены.'
+        ],
+        privacyTitle: 'Политика конфиденциальности',
+        privacyBody: [
+          'В соответствии с законом Андорры 29/2021 о защите персональных данных (LQPD), данные, переданные через форму заявки или по электронной почте, используются Yak Software SLU и Екатериной исключительно для ответа на ваш запрос и организации съёмки.',
+          'Персональные данные не передаются третьим лицам в маркетинговых целях и хранятся только в течение необходимого срока.',
+          'Вы можете запросить доступ, изменение или удаление своих данных в любой момент по адресу katubudnikova@gmail.com.'
+        ]
+      }
+    }
+  };
+})();

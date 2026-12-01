@@ -1,0 +1,15 @@
+# Raw high-res originals (~600 MB, kept locally only)
+photos/
+
+# Local helper & build scripts
+optimize-photos.ps1
+sync-photos.mjs
+build-seo.mjs
+preview.mjs
+update-photos.bat
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+node_modules/
