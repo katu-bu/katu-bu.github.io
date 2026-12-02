@@ -12,8 +12,7 @@
     activeSeriesCategory: 'love-story',
     lastSeriesCols: 3,
     lightboxItems: [],
-    lightboxIndex: 0,
-    copyTimer: null
+    lightboxIndex: 0
   };
 
   function prefixPath(relPath) {
@@ -41,9 +40,24 @@
     document.body.classList.toggle('is-modal-open', hasOpenOverlay);
   }
 
+  function detectDeviceLang(supported) {
+    const rawList = Array.isArray(navigator.languages) && navigator.languages.length
+      ? navigator.languages
+      : [navigator.language || navigator.userLanguage || ''];
+
+    for (const raw of rawList) {
+      if (!raw) continue;
+      const code = String(raw).toLowerCase().split(/[-_]/)[0];
+      if (supported.includes(code)) {
+        return code;
+      }
+    }
+    return config.defaultLang || 'en';
+  }
+
   function getInitialLang() {
-    const supported = config.supportedLangs || ['en', 'es', 'ca', 'ru'];
-    const pathMatch = window.location.pathname.match(/\/(es|ca|ru)(\/|$)/i);
+    const supported = config.supportedLangs || ['en', 'es', 'ca', 'fr', 'ru'];
+    const pathMatch = window.location.pathname.match(/\/(es|ca|fr|ru)(\/|$)/i);
     if (pathMatch && supported.includes(pathMatch[1].toLowerCase())) {
       return pathMatch[1].toLowerCase();
     }
@@ -67,7 +81,7 @@
     } catch {
       // Ignore storage access errors in restricted modes
     }
-    return config.defaultLang || 'en';
+    return detectDeviceLang(supported);
   }
 
   function applyTranslations() {
@@ -115,8 +129,10 @@
 
   function setLanguage(lang) {
     if (!(config.supportedLangs || []).includes(lang)) return;
+    let storageSaved = false;
     try {
       window.localStorage.setItem('ekaterina_lang', lang);
+      storageSaved = true;
     } catch {
       // Ignore storage errors
     }
@@ -124,8 +140,9 @@
     if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
       const baseRoot = assetPrefix ? '../' : './';
       const targetUrl = lang === 'en' ? baseRoot : `${baseRoot}${lang}/`;
+      const query = lang === 'en' && !storageSaved ? '?lang=en' : '';
       const hash = window.location.hash || '';
-      window.location.href = `${targetUrl}${hash}`;
+      window.location.href = `${targetUrl}${query}${hash}`;
       return;
     }
 
@@ -181,7 +198,6 @@
     const emailLink = document.getElementById('contact-email-link');
     if (emailLink && config.email) {
       emailLink.href = `mailto:${config.email}`;
-      emailLink.textContent = config.email;
     }
 
     const instaLink = document.getElementById('instagram-link');
@@ -411,7 +427,7 @@
         if (contactSection) {
           contactSection.scrollIntoView({ behavior: 'smooth' });
         }
-        if (nameInput) {
+        if (nameInput && !nameInput.closest('[hidden]')) {
           setTimeout(() => nameInput.focus({ preventScroll: true }), 400);
         }
       });
@@ -609,58 +625,10 @@
         if (contactSection) {
           contactSection.scrollIntoView({ behavior: 'smooth' });
         }
-        if (nameInput) {
+        if (nameInput && !nameInput.closest('[hidden]')) {
           setTimeout(() => nameInput.focus({ preventScroll: true }), 400);
         }
       });
-    });
-  }
-
-  function copyTextToClipboard(text) {
-    if (navigator.clipboard && window.isSecureContext) {
-      return navigator.clipboard.writeText(text);
-    }
-    return new Promise((resolve, reject) => {
-      const ta = document.createElement('textarea');
-      ta.value = text;
-      ta.setAttribute('readonly', '');
-      ta.style.position = 'fixed';
-      ta.style.opacity = '0';
-      document.body.appendChild(ta);
-      ta.select();
-      try {
-        const ok = document.execCommand('copy');
-        document.body.removeChild(ta);
-        if (ok) resolve();
-        else reject(new Error('Copy command failed'));
-      } catch (err) {
-        document.body.removeChild(ta);
-        reject(err);
-      }
-    });
-  }
-
-  function setupCopyEmail() {
-    const btn = document.getElementById('copy-email-btn');
-    const labelEl = btn ? btn.querySelector('[data-i18n]') : null;
-    if (!btn || !labelEl || !config.email) return;
-
-    btn.addEventListener('click', async () => {
-      try {
-        await copyTextToClipboard(config.email);
-        if (state.copyTimer) {
-          clearTimeout(state.copyTimer);
-        }
-        btn.classList.add('is-copied');
-        labelEl.textContent = t('contact.emailCopied');
-        state.copyTimer = window.setTimeout(() => {
-          btn.classList.remove('is-copied');
-          labelEl.textContent = t('contact.copyEmail');
-          state.copyTimer = null;
-        }, 2000);
-      } catch {
-        // Fallback: select email link if clipboard access is blocked
-      }
     });
   }
 
@@ -846,7 +814,6 @@
     setupSeriesModal();
     setupLightbox();
     setupPackages();
-    setupCopyEmail();
     setupContactForm();
     setupLegalModal();
     setupHistoryNavigation();

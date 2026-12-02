@@ -112,11 +112,10 @@
       },
       contact: {
         heading: 'CONTACT',
-        intro: 'Write to me with your ideas and preferred dates in Andorra.',
+        requestIntro: "Tell me about your idea and preferred dates, and I'll get back to you shortly.",
+        intro: 'Other ways to reach me - message me on Instagram or send an email.',
         emailLabel: 'EMAIL',
-        copyEmail: 'Copy',
-        emailCopied: 'Copied',
-        copyEmailAria: 'Copy email address',
+        emailAria: 'Send an email',
         instagramAria: 'Open Instagram profile',
         form: {
           nameLabel: 'Name',
@@ -326,11 +325,10 @@
       },
       contact: {
         heading: 'CONTACTO',
-        intro: 'Escríbeme contándome tu idea y las fechas que prefieres en Andorra.',
+        requestIntro: 'Cuéntame tu idea y las fechas que prefieres, y te responderé muy pronto.',
+        intro: 'Otras formas de contacto - escríbeme por Instagram o por correo electrónico.',
         emailLabel: 'EMAIL',
-        copyEmail: 'Copiar',
-        emailCopied: 'Copiado',
-        copyEmailAria: 'Copiar correo electrónico',
+        emailAria: 'Enviar un correo electrónico',
         instagramAria: 'Abrir perfil de Instagram',
         form: {
           nameLabel: 'Nombre',
@@ -540,11 +538,10 @@
       },
       contact: {
         heading: 'CONTACTE',
-        intro: 'Escriu-me amb la teva idea i les dates que prefereixes a Andorra.',
+        requestIntro: 'Explica’m la teva idea i les dates que prefereixes, i et respondré ben aviat.',
+        intro: 'Altres maneres de contactar - escriu-me per Instagram o per correu electrònic.',
         emailLabel: 'CORREU ELECTRÒNIC',
-        copyEmail: 'Copiar',
-        emailCopied: 'Copiat',
-        copyEmailAria: 'Copiar correu electrònic',
+        emailAria: 'Enviar un correu electrònic',
         instagramAria: "Obrir perfil d'Instagram",
         form: {
           nameLabel: 'Nom',
@@ -644,6 +641,219 @@
       }
     },
 
+    fr: {
+      meta: {
+        title: 'Ekaterina - Photographe en Andorre',
+        description: 'Photographie en lumière naturelle dans les Pyrénées d’Andorre : love story, maternité et grossesse, famille, portraits et reportages sur demande.'
+      },
+      nav: {
+        subtitle: 'Photographe en Andorre',
+        portfolio: 'Portfolio',
+        about: 'À propos',
+        packages: 'Tarifs',
+        faq: 'FAQ',
+        contact: 'Contact',
+        openMenu: 'Ouvrir le menu',
+        closeMenu: 'Fermer le menu',
+        langSwitcher: 'Sélecteur de langue'
+      },
+      hero: {
+        title: 'HISTOIRES INTEMPORELLES',
+        subtitle: 'CAPTURÉES EN ANDORRE',
+        scroll: 'DÉFILER',
+        imageAlt: 'Lac de montagne des Pyrénées au crépuscule en Andorre avec un couple au bord de l’eau'
+      },
+      highlights: {
+        eyebrow: 'PRÉSERVER DES ÉMOTIONS VRAIES AU FIL DES ANNÉES',
+        cta: 'Découvrir le portfolio'
+      },
+      categories: {
+        all: 'Tout',
+        'love-story': 'Love Story',
+        maternity: 'Maternité',
+        family: 'Famille',
+        portrait: 'Portrait'
+      },
+      portfolio: {
+        heading: 'PORTFOLIO',
+        viewSeries: 'Voir la série',
+        bookSession: 'Réserver cette séance',
+        closeSeries: 'Fermer la série',
+        photosUnit: 'photos',
+        onRequestHeading: 'SUR DEMANDE',
+        onRequestSubtitle: 'Événements, concerts, intérieurs et projets sur mesure',
+        eventsTitle: 'Événements et Concerts',
+        eventsCaption: 'Musique live, concerts et événements privés',
+        interiorsTitle: 'Intérieurs et Espaces',
+        interiorsCaption: 'Photographie d’intérieur pour architectes et designers',
+        sharedCta: 'Voir les tarifs et conditions'
+      },
+      about: {
+        heading: 'À PROPOS',
+        p1: "Je m’appelle Ekaterina, je vis en Andorre et je photographie en pleine nature. Entourée de montagnes, de lacs et de forêts, je puise mon inspiration dans le calme et la grandeur des Pyrénées.",
+        p2: "J’aime saisir les émotions sincères, les gestes tendres et créer des images vivantes que vous aurez plaisir à revoir année après année. Étant moi-même maman, je crée facilement un lien avec les enfants. Les séances se déroulent calmement, sans précipitation, et racontent vraiment votre histoire.",
+        cta: 'Me contacter',
+        imageAlt: 'Ekaterina tenant son appareil photo en plein air dans les Pyrénées d’Andorre'
+      },
+      packages: {
+        heading: 'TARIFS',
+        subtitle: 'Séances photo en Andorre',
+        popularBadge: '02 · POPULAIRE',
+        express: {
+          title: 'Essential',
+          price: '€150',
+          audience: 'Portrait individuel',
+          features: [
+            'Séance de 30 min',
+            '1 tenue · 1 lieu',
+            '10–20 photos retouchées',
+            'Livraison en 1-2 semaines'
+          ],
+          cta: 'Réserver',
+          alt: 'Portrait éditorial individuel en lumière naturelle de montagne'
+        },
+        standard: {
+          title: 'Signature',
+          price: '€250',
+          audience: 'Individuel, couple ou famille',
+          features: [
+            'Séance d’1 heure',
+            '1–2 tenues · 1 lieu',
+            '30–60 photos retouchées',
+            'Livraison en 2-3 semaines'
+          ],
+          cta: 'Réserver',
+          alt: 'Couple enlacé au coucher du soleil dans les Pyrénées d’Andorre'
+        },
+        reportage: {
+          title: 'Événements & Reportage',
+          price: '€200 / h',
+          audience: 'Événements privés et concerts',
+          features: [
+            'Minimum 2 heures',
+            'Reportage spontané et naturel',
+            'Galerie complète retouchée',
+            'Livraison adaptée au projet'
+          ],
+          cta: 'Demander',
+          alt: 'Photographie atmosphérique de concert et reportage sur le vif'
+        },
+        includesHeading: 'CHAQUE SÉANCE INCLUT',
+        includes: [
+          'Conseils personnalisés de lieux en Andorre',
+          'Conseils de tenues avant la séance'
+        ],
+        conditionsHeading: 'CONDITIONS',
+        conditions: [
+          'Le tarif final peut varier selon la distance et les spécificités du lieu',
+          'Report gratuit en cas de météo défavorable à une date qui convient à tous'
+        ]
+      },
+      contact: {
+        heading: 'CONTACT',
+        requestIntro: 'Parlez-moi de votre idée et de vos dates préférées, et je vous répondrai très rapidement.',
+        intro: 'Autres moyens de contact - écrivez-moi sur Instagram ou par e-mail.',
+        emailLabel: 'EMAIL',
+        emailAria: 'Envoyer un e-mail',
+        instagramAria: 'Ouvrir le profil Instagram',
+        form: {
+          nameLabel: 'Nom',
+          namePlaceholder: 'Votre nom',
+          emailLabel: 'E-mail',
+          emailPlaceholder: 'vous@exemple.com',
+          typeLabel: 'Type de séance',
+          types: {
+            'love-story': 'Love Story',
+            maternity: 'Maternité',
+            family: 'Famille',
+            portrait: 'Portrait',
+            express: 'Pack Essential (€150)',
+            standard: 'Pack Signature (€250)',
+            reportage: 'Événements & Reportage (€200/h)',
+            'on-request': 'Sur demande (Concert / Intérieur / Sur mesure)'
+          },
+          messageLabel: 'Message et dates',
+          messagePlaceholder: 'Dates souhaitées, idées de lieu ou questions',
+          submit: 'Envoyer le message',
+          sending: 'Envoi...',
+          errorMissing: 'Veuillez indiquer votre nom, votre e-mail et un court message.',
+          errorEmail: 'Veuillez saisir une adresse e-mail valide.',
+          successDraft: 'Votre messagerie s’est ouverte avec un message prêt pour katubudnikova@gmail.com.',
+          successSent: 'Merci, votre message a bien été envoyé. Je vous répondrai sous 24 heures.',
+          errorSend: 'Impossible d’envoyer directement pour le moment. Écrivez-moi à katubudnikova@gmail.com.',
+          mailSubjectPrefix: 'Demande de séance photo'
+        }
+      },
+      seo: {
+        ogLocale: 'fr_FR',
+        altSuffix: 'photographie en Andorre',
+        schemaDescription: 'Ekaterina est photographe en lumière naturelle en Andorre, spécialisée en séances couple (love story), maternité et grossesse, famille, portrait et reportage sur demande dans les Pyrénées.'
+      },
+      faq: {
+        heading: 'FAQ',
+        items: [
+          {
+            q: 'Où ont lieu les séances photo en Andorre ?',
+            a: 'Je photographie en pleine nature partout en Andorre : Andorre-la-Vieille, Encamp, Vall d’Incles, lac d’Engolasters, etc. Avant chaque séance, je sélectionne les meilleurs lieux selon la saison, la lumière et vos envies.'
+          },
+          {
+            q: 'Dans quelles langues communiquez-vous pendant la séance ?',
+            a: 'Je parle russe, anglais et espagnol - pour que chacun se sente à l’aise tout au long de la séance.'
+          },
+          {
+            q: 'Que se passe-t-il si la météo change en montagne ?',
+            a: 'Le temps dans les Pyrénées peut changer rapidement. En cas de pluie ou de mauvais temps, nous reportons la séance à une autre date qui convient à tous, sans frais supplémentaires.'
+          },
+          {
+            q: 'Aidez-vous à choisir les tenues et à préparer la séance ?',
+            a: 'Oui, chaque séance inclut une sélection personnalisée de lieux en Andorre et des conseils sur les tenues. Recommandations générales : choisir des vêtements en matières naturelles et aux tons doux de la nature, associer 3 couleurs maximum par famille en gardant un style harmonieux, éviter les grands imprimés et textes, et privilégier des pièces confortables et amples. En cas de doute, je vous guiderai toujours dans vos choix.',
+            intro: 'Oui, chaque séance inclut une sélection personnalisée de lieux en Andorre et des conseils sur les tenues. Recommandations générales :',
+            bullets: [
+              'choisir des vêtements en matières naturelles et aux tons doux de la nature,',
+              'associer 3 couleurs maximum par famille en gardant un style harmonieux,',
+              'éviter les grands imprimés et les logos ou textes,',
+              'privilégier des pièces confortables et amples.'
+            ],
+            outro: 'En cas de doute, je vous guiderai toujours dans vos choix.'
+          },
+          {
+            q: 'Sous combien de temps les photos sont-elles prêtes ?',
+            a: 'Les délais de livraison dépendent du format de séance choisi. Une livraison accélérée des photos est possible moyennant un supplément sur demande.'
+          },
+          {
+            q: 'Est-il possible de ne pas publier mes photos sur les réseaux sociaux ?',
+            a: 'En réservant une séance photo, vous acceptez ma vision artistique, mon style et ma retouche, ainsi que l’utilisation des images réalisées pour mon portfolio et les réseaux sociaux. En même temps, je comprends la situation de chaque famille - s’il est important pour vous de ne pas publier les photos de vos enfants ou votre séance grossesse, nous pouvons toujours en convenir à l’avance.'
+          }
+        ]
+      },
+      footer: {
+        copyright: '© 2026 Ekaterina · Andorra · Yak Software SLU',
+        legalNotice: 'Mentions légales',
+        privacyPolicy: 'Politique de confidentialité'
+      },
+      lightbox: {
+        close: 'Fermer la galerie',
+        prev: 'Photo précédente',
+        next: 'Photo suivante'
+      },
+      legal: {
+        close: 'Fermer la fenêtre',
+        noticeTitle: 'Mentions légales',
+        noticeBody: [
+          'Conformément à la législation en vigueur de la Principauté d’Andorre, ce site web est exploité par Yak Software SLU.',
+          'Marque et direction artistique : Ekaterina - Photographe en Andorre.',
+          'E-mail de contact : katubudnikova@gmail.com.',
+          'Toutes les photographies, séries et textes présentés sur ce site sont protégés par le droit d’auteur et la propriété intellectuelle. Toute reproduction ou diffusion sans autorisation écrite préalable est interdite.'
+        ],
+        privacyTitle: 'Politique de confidentialité',
+        privacyBody: [
+          'Conformément à la loi andorrane 29/2021 relative à la protection des données personnelles (LQPD), les données transmises via le formulaire ou par e-mail sont traitées uniquement par Yak Software SLU et Ekaterina pour répondre à votre demande.',
+          'Vos données ne sont ni cédées ni vendues à des tiers et ne sont conservées que le temps nécessaire au traitement de votre demande ou séance.',
+          'Vous pouvez exercer vos droits d’accès, de rectification ou de suppression à tout moment en écrivant à katubudnikova@gmail.com.'
+        ]
+      }
+    },
+
     ru: {
       meta: {
         title: 'Ekaterina - Фотограф в Андорре',
@@ -673,7 +883,7 @@
       categories: {
         all: 'Все',
         'love-story': 'Love Story',
-        maternity: 'Беременность',
+        maternity: 'В ожидании',
         family: 'Семейная',
         portrait: 'Портрет'
       },
@@ -754,11 +964,10 @@
       },
       contact: {
         heading: 'КОНТАКТЫ',
-        intro: 'Напишите мне о вашей идее и желаемых датах съёмки в Андорре.',
+        requestIntro: 'Расскажите о вашей идее и желаемых датах, и я скоро с вами свяжусь.',
+        intro: 'Другие способы связи - напишите мне в Instagram или на почту.',
         emailLabel: 'EMAIL',
-        copyEmail: 'Копировать',
-        emailCopied: 'Скопировано',
-        copyEmailAria: 'Скопировать email',
+        emailAria: 'Написать на почту',
         instagramAria: 'Открыть профиль Instagram',
         form: {
           nameLabel: 'Имя',
@@ -768,7 +977,7 @@
           typeLabel: 'Формат съёмки',
           types: {
             'love-story': 'Love Story',
-            maternity: 'Беременность',
+            maternity: 'В ожидании',
             family: 'Семейная съёмка',
             portrait: 'Портрет',
             express: 'Пакет Essential (€150)',

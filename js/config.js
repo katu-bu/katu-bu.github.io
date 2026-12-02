@@ -12,6 +12,6 @@
     // Example: 'https://formspree.io/f/your-form-id'
     formEndpoint: '',
     defaultLang: 'en',
-    supportedLangs: ['en', 'es', 'ca', 'ru']
+    supportedLangs: ['en', 'es', 'ca', 'fr', 'ru']
   };
 })();

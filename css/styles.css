@@ -44,6 +44,10 @@ body.is-modal-open {
   overflow: hidden;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 img {
   display: block;
   max-width: 100%;
@@ -943,13 +947,20 @@ button {
 }
 
 /* ============================================================
-   7. Contact (Email + Standalone Instagram Icon + Form)
+   7. Contact (Inquiry Form + Instagram & Email Channels Below)
    ============================================================ */
-.contact-grid {
-  display: grid;
-  grid-template-columns: minmax(260px, 0.9fr) minmax(300px, 1.1fr);
-  gap: clamp(36px, 6vw, 84px);
-  align-items: start;
+.contact-stack {
+  max-width: 820px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(40px, 5vw, 60px);
+}
+
+.contact-request-intro {
+  margin: 0 0 24px;
+  max-width: 52ch;
+  color: rgba(234, 230, 223, 0.85);
 }
 
 .contact-heading {
@@ -957,72 +968,9 @@ button {
 }
 
 .contact-intro {
-  margin: 0 0 36px;
-  max-width: 38ch;
+  margin: 0 0 28px;
+  max-width: 52ch;
   color: rgba(234, 230, 223, 0.85);
-}
-
-.contact-email-block {
-  padding-block: 18px;
-  border-top: 1px solid var(--border-dark);
-  border-bottom: 1px solid var(--border-dark);
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-.contact-label {
-  font-family: var(--font-display);
-  font-size: 11px;
-  letter-spacing: 0.18em;
-  color: var(--text-light-muted);
-}
-
-.contact-email-link {
-  font-family: var(--font-display);
-  font-size: clamp(17px, 1.8vw, 20px);
-  letter-spacing: 0.02em;
-  color: var(--text-light);
-  transition: opacity 0.2s ease;
-  word-break: break-word;
-}
-
-.contact-email-link:hover {
-  opacity: 0.72;
-}
-
-.contact-email-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 14px;
-  flex-wrap: wrap;
-}
-
-.copy-email-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 34px;
-  padding: 6px 14px;
-  border: 1px solid rgba(234, 230, 223, 0.28);
-  font-family: var(--font-display);
-  font-size: 11px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--text-light-muted);
-  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
-}
-
-.copy-email-btn:hover {
-  border-color: var(--text-light);
-  color: var(--text-light);
-}
-
-.copy-email-btn.is-copied {
-  border-color: var(--bg-stone);
-  background-color: var(--bg-stone);
-  color: var(--text-dark);
 }
 
 .hp-field {
@@ -1034,11 +982,13 @@ button {
   pointer-events: none;
 }
 
-.contact-social-block {
-  margin-top: 24px;
+.contact-channels {
+  display: flex;
+  align-items: center;
+  gap: 14px;
 }
 
-.instagram-icon-link {
+.contact-icon-link {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -1049,7 +999,7 @@ button {
   transition: border-color 0.25s ease, background-color 0.25s ease, color 0.25s ease;
 }
 
-.instagram-icon-link:hover {
+.contact-icon-link:hover {
   border-color: var(--text-light);
   background-color: var(--text-light);
   color: var(--bg-dark);
@@ -1486,10 +1436,6 @@ button {
 
   .about-media {
     max-width: 420px;
-  }
-
-  .contact-grid {
-    grid-template-columns: 1fr;
   }
 
   .on-request-grid {
