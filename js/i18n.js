@@ -51,9 +51,9 @@
       },
       about: {
         heading: 'ABOUT ME',
-        p1: "I'm Ekaterina, a natural-light photographer living in Andorra. Surrounded by mountains, lakes, and forests, I draw constant inspiration from the stillness and scale of the Pyrenees.",
-        p2: "I believe in natural, unposed sessions full of movement and life. I love catching genuine emotions, gentle touches, and honest frames you'll want to revisit years from now. As a mom myself, I naturally connect with children so sessions feel relaxed, unhurried, and true to you.",
-        p3: 'I speak Spanish, Russian, and English, and I am currently learning Catalan.',
+        p1: "Hi, I'm Ekaterina. I live in Andorra, speak Spanish, Russian, and English, and I am currently learning Catalan. I photograph outdoors in nature - surrounded by the mountains, lakes, and forests of the Pyrenees where I find my inspiration.",
+        p2: "I love catching genuine emotions and gentle touches. Sessions unfold calmly, without stiff posing or rushing - truly about you and your story.",
+        p3: "As a mom myself, I naturally connect with children. I would love to create photographs for you and your loved ones that you'll want to revisit again and again years from now.",
         cta: 'Get in touch',
         imageAlt: 'Ekaterina holding her camera outdoors in the sunlit Pyrenees mountains of Andorra'
       },
@@ -266,9 +266,9 @@
       },
       about: {
         heading: 'SOBRE MÍ',
-        p1: 'Soy Ekaterina, fotógrafa de luz natural y vivo en Andorra. Rodeada de montañas, lagos y bosques, encuentro inspiración constante en la calma y la grandeza de los Pirineos.',
-        p2: 'Me encantan las sesiones naturales y llenas de vida, en movimiento y sin poses forzadas. Disfruto capturando emociones sinceras, gestos delicados e imágenes a las que querrás volver con el paso de los años. Como madre, conecto de forma natural con los niños para que cada sesión sea tranquila, sin prisas y fiel a vosotros.',
-        p3: 'Hablo español, ruso e inglés, y actualmente estoy aprendiendo catalán.',
+        p1: 'Hola, me llamo Ekaterina. Vivo en Andorra, hablo español, ruso e inglés, y actualmente estoy aprendiendo catalán. Fotografío en la naturaleza - entre las montañas, lagos y bosques de los Pirineos encuentro mi inspiración.',
+        p2: 'Me encanta capturar emociones sinceras y gestos delicados. Las sesiones transcurren con calma, sin poses forzadas ni prisas - pensadas de verdad para vosotros y vuestra historia.',
+        p3: 'Soy madre, así que conecto con facilidad con los niños. Estaré encantada de crear para ti y los tuyos fotografías a las que os apetezca volver una y otra vez con el paso de los años.',
         cta: 'Hablemos',
         imageAlt: 'Ekaterina con su cámara al aire libre en las montañas de Andorra'
       },
@@ -481,9 +481,9 @@
       },
       about: {
         heading: 'SOBRE MI',
-        p1: "Sóc l'Ekaterina, fotògrafa de llum natural i visc a Andorra. Envoltada de muntanyes, llacs i boscos, trobo inspiració constant en la calma i la grandesa dels Pirineus.",
-        p2: "Aposto per sessions naturals, vives i en moviment, sense poses forçades. M'encanta capturar emocions genuïnes, gestos tendres i imatges a les quals voldràs tornar d'aquí a uns anys. Com a mare, connecto de manera natural amb els infants perquè cada sessió sigui tranquil·la, sense presses i autèntica.",
-        p3: 'Parlo castellà, rus i anglès, i actualment estic aprenent català.',
+        p1: "Hola, em dic Ekaterina. Visc a Andorra, parlo castellà, rus i anglès, i actualment estic aprenent català. Fotografio a la natura - entre les muntanyes, llacs i boscos dels Pirineus trobo la meva inspiració.",
+        p2: "M'encanta capturar emocions sinceres i gestos tendres. Les sessions transcorren amb calma, sense poses forçades ni presses - pensades de debò per a vosaltres i la vostra història.",
+        p3: "Sóc mare, així que connecto amb facilitat amb els infants. Estaré encantada de crear per a tu i els teus fotografies a les quals us vingui de gust tornar una vegada i una altra d'aquí a uns anys.",
         cta: 'Contactar',
         imageAlt: 'Ekaterina amb la seva càmera a les muntanyes d’Andorra'
       },
@@ -696,9 +696,9 @@
       },
       about: {
         heading: 'À PROPOS',
-        p1: "Je m’appelle Ekaterina, je vis en Andorre et je photographie en pleine nature. Entourée de montagnes, de lacs et de forêts, je puise mon inspiration dans le calme et la grandeur des Pyrénées.",
-        p2: "Je privilégie des séances naturelles, vivantes et en mouvement, sans poses figées. J’aime saisir les émotions sincères, les gestes tendres et créer des images que vous aurez plaisir à revoir année après année. Étant moi-même maman, je crée facilement un lien avec les enfants. Les séances se déroulent calmement, sans précipitation, et racontent vraiment votre histoire.",
-        p3: 'Je parle espagnol, russe et anglais, et j’apprends actuellement le catalan.',
+        p1: "Bonjour, je m’appelle Ekaterina. Je vis en Andorre, je parle espagnol, russe et anglais, et j’apprends actuellement le catalan. Je photographie en pleine nature - au cœur des montagnes, des lacs et des forêts des Pyrénées où je puise mon inspiration.",
+        p2: "J’aime saisir les émotions sincères et les gestes tendres. Les séances se déroulent calmement, sans poses figées ni précipitation - vraiment centrées sur vous et votre histoire.",
+        p3: "Étant moi-même maman, je crée facilement un lien avec les enfants. Je serais ravie de créer pour vous et vos proches des images que vous aurez plaisir à revoir encore et encore au fil des années.",
         cta: 'Me contacter',
         imageAlt: 'Ekaterina tenant son appareil photo en plein air dans les Pyrénées d’Andorre'
       },
@@ -911,9 +911,9 @@
       },
       about: {
         heading: 'ОБО МНЕ',
-        p1: 'Меня зовут Екатерина, я живу в Андорре и фотографирую на природе. В окружении гор, озёр и лесов я черпаю вдохновение в тишине и величии Пиренеев.',
-        p2: 'Мне близки естественные, живые съёмки в движении - без заученного позирования. Мне нравится ловить искренние эмоции, нежные прикосновения и создавать кадры, к которым захочется возвращаться вновь и вновь спустя годы. Я сама мама, поэтому мне удается находить контакт с детьми. Съёмки проходят спокойно, без спешки и по-настоящему про вас и вашу историю.',
-        p3: 'Я говорю на испанском, русском и английском языках, а сейчас изучаю каталанский.',
+        p1: 'Привет, меня зовут Екатерина. Я живу в Андорре, говорю на испанском, русском и английском, а сейчас изучаю каталанский. Фотографирую на природе - среди гор, озёр и лесов Пиренеев я нахожу своё вдохновение.',
+        p2: 'Мне нравится ловить искренние эмоции и нежные прикосновения. Съёмки проходят спокойно, без позирования и спешки - по-настоящему про вас и вашу историю.',
+        p3: 'Я сама мама, поэтому мне легко находить контакт с детьми. Буду рада создать для вас и ваших близких кадры, к которым захочется возвращаться вновь и вновь спустя годы.',
         cta: 'Связаться',
         imageAlt: 'Екатерина с камерой на фоне гор Андорры в закатном свете'
       },
