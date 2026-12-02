@@ -985,6 +985,7 @@ button {
 .contact-channels {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 14px;
 }
 
@@ -1003,6 +1004,23 @@ button {
   border-color: var(--text-light);
   background-color: var(--text-light);
   color: var(--bg-dark);
+}
+
+.contact-email-feedback {
+  font-family: var(--font-display);
+  font-size: 13px;
+  letter-spacing: 0.03em;
+  color: var(--bg-stone);
+  opacity: 0;
+  transform: translateY(2px);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+  pointer-events: none;
+}
+
+.contact-email-feedback.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
 }
 
 /* Contact Form */

@@ -116,6 +116,7 @@
         intro: 'Other ways to reach me - message me on Instagram or send an email.',
         emailLabel: 'EMAIL',
         emailAria: 'Send an email',
+        emailCopied: 'Email copied',
         instagramAria: 'Open Instagram profile',
         form: {
           nameLabel: 'Name',
@@ -329,6 +330,7 @@
         intro: 'Otras formas de contacto - escríbeme por Instagram o por correo electrónico.',
         emailLabel: 'EMAIL',
         emailAria: 'Enviar un correo electrónico',
+        emailCopied: 'Correo copiado',
         instagramAria: 'Abrir perfil de Instagram',
         form: {
           nameLabel: 'Nombre',
@@ -542,6 +544,7 @@
         intro: 'Altres maneres de contactar - escriu-me per Instagram o per correu electrònic.',
         emailLabel: 'CORREU ELECTRÒNIC',
         emailAria: 'Enviar un correu electrònic',
+        emailCopied: 'Correu copiat',
         instagramAria: "Obrir perfil d'Instagram",
         form: {
           nameLabel: 'Nom',
@@ -755,6 +758,7 @@
         intro: 'Autres moyens de contact - écrivez-moi sur Instagram ou par e-mail.',
         emailLabel: 'EMAIL',
         emailAria: 'Envoyer un e-mail',
+        emailCopied: 'E-mail copié',
         instagramAria: 'Ouvrir le profil Instagram',
         form: {
           nameLabel: 'Nom',
@@ -968,6 +972,7 @@
         intro: 'Другие способы связи - напишите мне в Instagram или на почту.',
         emailLabel: 'EMAIL',
         emailAria: 'Написать на почту',
+        emailCopied: 'Email скопирован',
         instagramAria: 'Открыть профиль Instagram',
         form: {
           nameLabel: 'Имя',

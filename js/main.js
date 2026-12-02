@@ -12,7 +12,8 @@
     activeSeriesCategory: 'love-story',
     lastSeriesCols: 3,
     lightboxItems: [],
-    lightboxIndex: 0
+    lightboxIndex: 0,
+    emailFeedbackTimer: null
   };
 
   function prefixPath(relPath) {
@@ -617,6 +618,60 @@
   /* ============================================================
      Packages & Contact Form
      ============================================================ */
+  function copyTextToClipboard(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise((resolve, reject) => {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        const ok = document.execCommand('copy');
+        document.body.removeChild(ta);
+        if (ok) resolve();
+        else reject(new Error('Copy command failed'));
+      } catch (err) {
+        document.body.removeChild(ta);
+        reject(err);
+      }
+    });
+  }
+
+  function setupEmailLink() {
+    const emailLink = document.getElementById('contact-email-link');
+    const feedbackEl = document.getElementById('contact-email-feedback');
+    if (!emailLink || !feedbackEl || !config.email) return;
+
+    emailLink.addEventListener('click', async () => {
+      let copied = false;
+      try {
+        await copyTextToClipboard(config.email);
+        copied = true;
+      } catch {
+        copied = false;
+      }
+
+      if (state.emailFeedbackTimer) {
+        clearTimeout(state.emailFeedbackTimer);
+      }
+
+      feedbackEl.textContent = copied
+        ? `${config.email} · ${t('contact.emailCopied')}`
+        : config.email;
+      feedbackEl.classList.add('is-visible');
+
+      state.emailFeedbackTimer = window.setTimeout(() => {
+        feedbackEl.classList.remove('is-visible');
+        state.emailFeedbackTimer = null;
+      }, 5000);
+    });
+  }
+
   function setupPackages() {
     document.querySelectorAll('[data-book-package]').forEach((btn) => {
       btn.addEventListener('click', () => {
@@ -814,6 +869,7 @@
     setupSeriesModal();
     setupLightbox();
     setupPackages();
+    setupEmailLink();
     setupContactForm();
     setupLegalModal();
     setupHistoryNavigation();
