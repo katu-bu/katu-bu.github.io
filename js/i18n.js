@@ -64,7 +64,7 @@
         express: {
           title: 'Essential',
           price: '€150',
-          audience: 'Individual portrait',
+          audience: 'Express session',
           features: [
             '30 min session',
             '1 look · 1 location',
@@ -114,7 +114,7 @@
       contact: {
         heading: 'CONTACT',
         requestIntro: "Tell me about your idea and preferred dates, and I'll get back to you shortly.",
-        intro: 'Other ways to reach me - message me on Instagram or send an email.',
+        intro: 'You can reach me on Instagram or by email.',
         emailLabel: 'EMAIL',
         emailAria: 'Send an email',
         emailCopied: 'Email copied',
@@ -279,7 +279,7 @@
         express: {
           title: 'Essential',
           price: '€150',
-          audience: 'Retrato individual',
+          audience: 'Sesión exprés',
           features: [
             'Sesión de 30 min',
             '1 estilismo · 1 localización',
@@ -329,7 +329,7 @@
       contact: {
         heading: 'CONTACTO',
         requestIntro: 'Cuéntame tu idea y las fechas que prefieres, y te responderé muy pronto.',
-        intro: 'Otras formas de contacto - escríbeme por Instagram o por correo electrónico.',
+        intro: 'Puedes contactarme por Instagram o por correo electrónico.',
         emailLabel: 'EMAIL',
         emailAria: 'Enviar un correo electrónico',
         emailCopied: 'Correo copiado',
@@ -494,7 +494,7 @@
         express: {
           title: 'Essential',
           price: '€150',
-          audience: 'Retrat individual',
+          audience: 'Sessió exprés',
           features: [
             'Sessió de 30 min',
             '1 vestuari · 1 localització',
@@ -544,7 +544,7 @@
       contact: {
         heading: 'CONTACTE',
         requestIntro: 'Explica’m la teva idea i les dates que prefereixes, i et respondré ben aviat.',
-        intro: 'Altres maneres de contactar - escriu-me per Instagram o per correu electrònic.',
+        intro: 'Pots contactar-me per Instagram o per correu electrònic.',
         emailLabel: 'CORREU ELECTRÒNIC',
         emailAria: 'Enviar un correu electrònic',
         emailCopied: 'Correu copiat',
@@ -709,7 +709,7 @@
         express: {
           title: 'Essential',
           price: '€150',
-          audience: 'Portrait individuel',
+          audience: 'Séance express',
           features: [
             'Séance de 30 min',
             '1 tenue · 1 lieu',
@@ -759,7 +759,7 @@
       contact: {
         heading: 'CONTACT',
         requestIntro: 'Parlez-moi de votre idée et de vos dates préférées, et je vous répondrai très rapidement.',
-        intro: 'Autres moyens de contact - écrivez-moi sur Instagram ou par e-mail.',
+        intro: 'Vous pouvez me contacter sur Instagram ou par e-mail.',
         emailLabel: 'EMAIL',
         emailAria: 'Envoyer un e-mail',
         emailCopied: 'E-mail copié',
@@ -924,7 +924,7 @@
         express: {
           title: 'Essential',
           price: '€150',
-          audience: 'Индивидуальный портрет',
+          audience: 'Экспресс-съёмка',
           features: [
             '30 минут съёмки',
             '1 образ · 1 локация',
@@ -974,7 +974,7 @@
       contact: {
         heading: 'КОНТАКТЫ',
         requestIntro: 'Расскажите о вашей идее и желаемых датах, и я скоро с вами свяжусь.',
-        intro: 'Другие способы связи - напишите мне в Instagram или на почту.',
+        intro: 'Связаться со мной можно в Instagram или по почте.',
         emailLabel: 'EMAIL',
         emailAria: 'Написать на почту',
         emailCopied: 'Email скопирован',
